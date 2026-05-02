@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">DSPM_Taller9</string>
+    <string name = "tv">Animaciones</string>
+    <string name="btn">Click</string>
+</resources>
